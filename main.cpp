@@ -1,4 +1,4 @@
-// This is a simple C++ program that prints "Hello World!" to the console.
+// This is a simple C++ program that prints "Hello Eli!" to the console.
 
 #include <iostream>
 
@@ -7,6 +7,6 @@ using namespace std;
 
 int main()
 {
-  cout << "Hello World!\n";
+  cout << "Hello Eli!\n";
 }
 
